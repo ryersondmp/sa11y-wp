@@ -154,15 +154,13 @@ function sa11y_load_scripts()
     $splitLang = explode('_', get_locale());
     $lang      = $splitLang[0];
     $country   = $splitLang[1] ?? '';
-    $languages = ['bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi', 'fr', 'hu', 'id', 'it', 'ja', 'ko', 'lt', 'lv', 'nb', 'nl', 'pl', 'pt', 'ro', 'sl', 'sk', 'sv', 'tr', 'ua', 'uk', 'zh'];
+    $languages = ['ar', 'bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'et', 'fi', 'fr', 'hu', 'id', 'it', 'ja', 'ko', 'lt', 'lv', 'nb', 'nl', 'pl', 'pt', 'ro', 'ru', 'sl', 'sk', 'sv', 'tr', 'ua', 'uk', 'zh'];
 
     // Check if Sa11y supports language.
     if (!in_array($lang, $languages)) {
       $lang = "en";
     } else if ($lang === "pt") {
       $lang = ($country === "BR") ? "ptBR" : "ptPT";
-    } else if ($lang === "uk") {
-      $lang = "ua";
     } else if ($lang === "en") {
       $lang = ($country === "US") ? "enUS" : "en";
     }

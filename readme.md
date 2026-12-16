@@ -15,6 +15,9 @@ Created and maintained by [Adam Chaboryk](https://github.com/adamchaboryk).
 
 ## Changelog
 
+### 1.3.0
+* Upgrade to Sa11y 5.2.2
+
 ### 1.2.9
 * Upgrade to Sa11y 5.0.9
 

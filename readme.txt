@@ -2,9 +2,9 @@
 Contributors: adamchaboryk
 Tags: accessibility, accessibility automated testing, accessibility checker, wcag, audit
 Requires at least: 5.6
-Tested up to: 7.0.2
+Tested up to: 7.2.0
 Requires PHP: 7.2
-Stable tag: 1.2.9
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,6 +36,11 @@ Visit the [project website](https://sa11y.netlify.app/) for a demo or to learn m
 4. The Advanced Settings page where admins can customize different settings.
 
 == Changelog ==
+
+= 1.3.0 =
+* Upgrade to Sa11y 5.2.2
+* New accessibility checks and performance improvements.
+* New Russian and Arabic translations.
 
 = 1.2.9 =
 * Upgrade to Sa11y 5.0.9
